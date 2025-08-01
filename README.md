@@ -9,8 +9,8 @@ You need to first install Conda for the enviroment.
 The complete workflow in one place:
 
 ```bash
-git clone <your-repo-url>
-cd orbifolder-claude
+git clone <repo>
+cd orbifolder-vene
 conda env create -f environment.yml
 conda activate orbifolder
 cd orbifolder-1.2.1 && mkdir build && cd build
@@ -27,8 +27,8 @@ cmake .. && make -j4
 
 ### 1. Clone the Repository
 ```bash
-git clone <your-repo-url>
-cd orbifolder-claude
+git clone <repo>
+cd orbifolder-vene
 ```
 
 ### 2. Create the Environment
