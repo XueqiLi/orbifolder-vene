@@ -22,12 +22,25 @@ conda env create -f environment.yml
 conda activate orbifolder
 ```
 
-### 3. Compile (Manual Method)
-The original autotools build system has compatibility issues on modern systems. Use manual compilation:
+### 3. Compile with CMake
+The project now includes a modern CMake build system that works reliably:
 
 ```bash
-cd orbifolder-1.2.1/src
-# Compilation commands will be added here
+cd orbifolder-1.2.1
+mkdir build && cd build
+cmake ..
+make -j4
+```
+
+The executable will be created at: `build/src/orbifolder/orbifolder`
+
+### Alternative: Original Autotools (May Have Issues)
+The original autotools build system may have compatibility issues on modern systems:
+
+```bash
+cd orbifolder-1.2.1
+./configure
+make
 ```
 
 ## Environment Details
@@ -68,7 +81,7 @@ conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/r
 ### Create Environment Manually
 If `environment.yml` is missing:
 ```bash
-conda create -n orbifolder -c conda-forge gsl boost-cpp
+conda create -n orbifolder -c conda-forge gsl boost-cpp cmake pkg-config
 ```
 
 ## Project Structure
