@@ -1,0 +1,134 @@
+point group
+3
+3
+
+ZMxZN
+true
+
+begin twist
+    0   1/3   0/1  -1/3
+    0   1/3  -1/3   0/3
+end twist
+
+begin twist space group generators
+1 0     0     0     0     0     0     0
+0 1     0     0     0     0     0     0
+end twist space group generators
+
+begin shift space group generators
+0 0     1     0     0     0     0     0
+0 0     0     1     0     0     0     0
+0 0     0     0     1     0     0     0
+0 0     0     0     0     1     0     0
+0 0     0     0     0     0     1     0
+0 0     0     0     0     0     0     1
+end shift space group generators
+
+lattice label
+SU(3)^3
+
+begin lattice
+next lattice vector
+1.41421360
+0.00000000
+0.00000000
+0.00000000
+0.00000000
+0.00000000
+next lattice vector
+-0.70710678
+1.22474490
+0.00000000
+0.00000000
+0.00000000
+0.00000000
+next lattice vector
+0.00000000
+0.00000000
+1.41421360
+0.00000000
+0.00000000
+0.00000000
+next lattice vector
+0.00000000
+0.00000000
+-0.70710678
+1.22474490
+0.00000000
+0.00000000
+next lattice vector
+0.00000000
+0.00000000
+0.00000000
+0.00000000
+1.41421360
+0.00000000
+next lattice vector
+0.00000000
+0.00000000
+0.00000000
+0.00000000
+-0.70710678
+1.22474490
+end lattice
+
+begin discrete symmetries
+new non-R symmetry
+3
+0
+1 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0
+new non-R symmetry
+3
+0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+new non-R symmetry
+3
+0
+0 0 1 1 0 0 0 0
+0 0 0 1 0 0 0 0
+new non-R symmetry
+3
+0
+0 0 0 0 1 1 0 0
+0 0 0 0 0 1 0 0
+new non-R symmetry
+3
+0
+0 0 0 0 0 0 1 1
+0 0 0 0 0 0 0 1
+new R symmetry
+3
+-1/1
+0 1 0 0
+new R symmetry
+3
+-1/1
+0 0 1 0
+new R symmetry
+3
+-1/1
+0 0 0 1
+new modular symmetry
+T1
+-1
+1
+-1 1 -1
+new modular symmetry
+T2
+-1
+2
+-1 1 -1
+new modular symmetry
+T3
+-1
+3
+-1 1 -1
+end discrete symmetries
+
+find Wilson lines relations
+
+create constructing elements
+
+create centralizer elements

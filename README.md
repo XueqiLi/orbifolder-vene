@@ -4,7 +4,9 @@ This repository contains the Orbifolder v1.2.1 string theory computation tool wi
 
 ## Complete Quick Start
 
-For your advisor - the complete workflow in one place:
+You need to first install Conda for the enviroment.
+
+The complete workflow in one place:
 
 ```bash
 git clone <your-repo-url>
@@ -98,21 +100,6 @@ If `environment.yml` is missing:
 conda create -n orbifolder -c conda-forge gsl boost-cpp cmake pkg-config
 ```
 
-## Project Structure
-
-```
-orbifolder-1.2.1/
-├── src/
-│   ├── orbifolder/     # Main orbifolder classes (~50 C++ files)
-│   ├── groupTheory/    # Group theory mathematics
-│   ├── linalg/         # Linear algebra utilities
-│   ├── io/             # Input/output handling
-│   └── examples/       # Sample code
-├── Geometry/           # 150+ space group configurations
-├── GaugeInvariance/    # Gauge theory constraint files
-└── Config/             # Build configuration files
-```
-
 ## Troubleshooting
 
 ### Environment Issues
@@ -140,18 +127,3 @@ ls $CONDA_PREFIX/lib | grep gsl
 ```bash
 export DYLD_LIBRARY_PATH=$CONDA_PREFIX/lib:$DYLD_LIBRARY_PATH
 ```
-
-## Citation
-
-This is Orbifolder v1.2.1. For citations, please refer to:
-- arXiv:1110.5229 [hep-th]
-- Original documentation in the `README` file
-
-## License
-
-GNU General Public License (see `COPYING` file)
-
-## Contact
-
-Original software: orbifolder@projects.hepforge.org
-Environment setup: [Your contact information]
