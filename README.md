@@ -2,7 +2,21 @@
 
 This repository contains the Orbifolder v1.2.1 string theory computation tool with a reproducible build environment setup.
 
-## Quick Start
+## Complete Quick Start
+
+For your advisor - the complete workflow in one place:
+
+```bash
+git clone <your-repo-url>
+cd orbifolder-claude
+conda env create -f environment.yml
+conda activate orbifolder
+cd orbifolder-1.2.1 && mkdir build && cd build
+cmake .. && make -j4
+./src/orbifolder/orbifolder  # Working Orbifolder!
+```
+
+## Detailed Instructions
 
 ### Prerequisites
 - macOS or Linux
