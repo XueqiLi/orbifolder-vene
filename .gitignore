@@ -1,0 +1,54 @@
+# Build directories
+build/
+orbifolder-1.2.1/build/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Compiled binaries
+*.exe
+*.out
+orbifolder
+
+# Object files
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Conda/Python
+__pycache__/
+*.pyc
+.env
+
+# Temporary files
+*~
+*.tmp
+
+# Log files
+*.log
+
+# Autotools generated files (from original build system)
+config.log
+config.status
+libtool
+autom4te.cache/
+.deps/
+stamp-h1
+
+# Claude Code files (optional - these are workspace files)
+.claude/
