@@ -1,4 +1,5 @@
 begin model
+// Z_6-II model 1 from "The Heterotic Road to the MSSM with R parity", arXiv:0708.2691 [hep-th]
 Label:Z6IIOrbifold_HR1
 SpaceGroup:Geometry/Geometry_Z6-II_G2xSU3xSU2^2.txt
 Lattice:E8xE8
